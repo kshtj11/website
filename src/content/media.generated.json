@@ -1,0 +1,958 @@
+{
+  "ek-time": {
+    "cover": null,
+    "images": [
+      {
+        "src": "/projects/ek-time/01.webp",
+        "width": 1400,
+        "height": 1254
+      },
+      {
+        "src": "/projects/ek-time/02.webp",
+        "width": 1400,
+        "height": 2170
+      },
+      {
+        "src": "/projects/ek-time/03.webp",
+        "width": 2800,
+        "height": 1766
+      },
+      {
+        "src": "/projects/ek-time/04.webp",
+        "width": 2800,
+        "height": 1700
+      },
+      {
+        "src": "/projects/ek-time/05.webp",
+        "width": 2800,
+        "height": 1768
+      },
+      {
+        "src": "/projects/ek-time/06.webp",
+        "width": 2800,
+        "height": 2618
+      },
+      {
+        "src": "/projects/ek-time/07.webp",
+        "width": 2800,
+        "height": 1700
+      },
+      {
+        "src": "/projects/ek-time/08.webp",
+        "width": 2800,
+        "height": 2218
+      },
+      {
+        "src": "/projects/ek-time/09.webp",
+        "width": 2800,
+        "height": 2300
+      },
+      {
+        "src": "/projects/ek-time/10.webp",
+        "width": 2800,
+        "height": 1600
+      },
+      {
+        "src": "/projects/ek-time/11.webp",
+        "width": 2800,
+        "height": 1500
+      },
+      {
+        "src": "/projects/ek-time/12.webp",
+        "width": 2800,
+        "height": 1600
+      },
+      {
+        "src": "/projects/ek-time/13.webp",
+        "width": 2800,
+        "height": 1170
+      },
+      {
+        "src": "/projects/ek-time/14.webp",
+        "width": 2800,
+        "height": 1272
+      },
+      {
+        "src": "/projects/ek-time/15.webp",
+        "width": 2800,
+        "height": 1890
+      },
+      {
+        "src": "/projects/ek-time/16.webp",
+        "width": 2800,
+        "height": 304
+      },
+      {
+        "src": "/projects/ek-time/17.webp",
+        "width": 2800,
+        "height": 1700
+      },
+      {
+        "src": "/projects/ek-time/18.webp",
+        "width": 2800,
+        "height": 1700
+      },
+      {
+        "src": "/projects/ek-time/19.webp",
+        "width": 2800,
+        "height": 1700
+      },
+      {
+        "src": "/projects/ek-time/20.webp",
+        "width": 2800,
+        "height": 2400
+      },
+      {
+        "src": "/projects/ek-time/21.webp",
+        "width": 2800,
+        "height": 1800
+      },
+      {
+        "src": "/projects/ek-time/22.webp",
+        "width": 2800,
+        "height": 1800
+      },
+      {
+        "src": "/projects/ek-time/23.webp",
+        "width": 2800,
+        "height": 2300
+      },
+      {
+        "src": "/projects/ek-time/24.webp",
+        "width": 2800,
+        "height": 2000
+      },
+      {
+        "src": "/projects/ek-time/25.webp",
+        "width": 2800,
+        "height": 1522
+      },
+      {
+        "src": "/projects/ek-time/26.webp",
+        "width": 2800,
+        "height": 1434
+      },
+      {
+        "src": "/projects/ek-time/27.webp",
+        "width": 2800,
+        "height": 1700
+      },
+      {
+        "src": "/projects/ek-time/28.webp",
+        "width": 2800,
+        "height": 2800
+      },
+      {
+        "src": "/projects/ek-time/29.webp",
+        "width": 2800,
+        "height": 1670
+      },
+      {
+        "src": "/projects/ek-time/30.webp",
+        "width": 1400,
+        "height": 879
+      },
+      {
+        "src": "/projects/ek-time/31.webp",
+        "width": 1400,
+        "height": 678
+      },
+      {
+        "src": "/projects/ek-time/32.webp",
+        "width": 1400,
+        "height": 661
+      },
+      {
+        "src": "/projects/ek-time/33.webp",
+        "width": 1400,
+        "height": 650
+      },
+      {
+        "src": "/projects/ek-time/34.webp",
+        "width": 1400,
+        "height": 624
+      },
+      {
+        "src": "/projects/ek-time/35.webp",
+        "width": 1400,
+        "height": 703
+      },
+      {
+        "src": "/projects/ek-time/36.webp",
+        "width": 2800,
+        "height": 1820
+      },
+      {
+        "src": "/projects/ek-time/37.webp",
+        "width": 2800,
+        "height": 1400
+      },
+      {
+        "src": "/projects/ek-time/38.webp",
+        "width": 2800,
+        "height": 1798
+      },
+      {
+        "src": "/projects/ek-time/39.webp",
+        "width": 2800,
+        "height": 1798
+      },
+      {
+        "src": "/projects/ek-time/40.webp",
+        "width": 2800,
+        "height": 2382
+      },
+      {
+        "src": "/projects/ek-time/41.webp",
+        "width": 2800,
+        "height": 2252
+      },
+      {
+        "src": "/projects/ek-time/42.webp",
+        "width": 2800,
+        "height": 2204
+      },
+      {
+        "src": "/projects/ek-time/43.webp",
+        "width": 2800,
+        "height": 2022
+      },
+      {
+        "src": "/projects/ek-time/44.webp",
+        "width": 2800,
+        "height": 1906
+      },
+      {
+        "src": "/projects/ek-time/45.webp",
+        "width": 2800,
+        "height": 1748
+      },
+      {
+        "src": "/projects/ek-time/46.webp",
+        "width": 2800,
+        "height": 956
+      }
+    ]
+  },
+  "lenskart": {
+    "cover": {
+      "src": "/projects/lenskart/cover.webp",
+      "width": 800,
+      "height": 800
+    },
+    "images": [
+      {
+        "src": "/projects/lenskart/slice-0.webp",
+        "width": 808,
+        "height": 632
+      },
+      {
+        "src": "/projects/lenskart/slice-1.webp",
+        "width": 1400,
+        "height": 987
+      },
+      {
+        "src": "/projects/lenskart/slice-2.webp",
+        "width": 1400,
+        "height": 748
+      },
+      {
+        "src": "/projects/lenskart/slice-3.webp",
+        "width": 1400,
+        "height": 875
+      },
+      {
+        "src": "/projects/lenskart/slice-4.webp",
+        "width": 1400,
+        "height": 1454
+      },
+      {
+        "src": "/projects/lenskart/slice-5.webp",
+        "width": 1400,
+        "height": 818
+      },
+      {
+        "src": "/projects/lenskart/slice-6.webp",
+        "width": 1400,
+        "height": 891
+      },
+      {
+        "src": "/projects/lenskart/slice-7.webp",
+        "width": 1400,
+        "height": 1272
+      },
+      {
+        "src": "/projects/lenskart/slice-8.webp",
+        "width": 1400,
+        "height": 1378
+      },
+      {
+        "src": "/projects/lenskart/slice-9.webp",
+        "width": 1400,
+        "height": 1436
+      },
+      {
+        "src": "/projects/lenskart/slice-10.webp",
+        "width": 1400,
+        "height": 757
+      },
+      {
+        "src": "/projects/lenskart/slice-11.webp",
+        "width": 1400,
+        "height": 1408
+      },
+      {
+        "src": "/projects/lenskart/slice-12.webp",
+        "width": 1400,
+        "height": 478
+      },
+      {
+        "src": "/projects/lenskart/slice-13.webp",
+        "width": 1400,
+        "height": 1500
+      },
+      {
+        "src": "/projects/lenskart/slice-16.webp",
+        "width": 1400,
+        "height": 1254
+      },
+      {
+        "src": "/projects/lenskart/slice-17.webp",
+        "width": 1400,
+        "height": 968
+      },
+      {
+        "src": "/projects/lenskart/slice-18.webp",
+        "width": 1400,
+        "height": 826
+      },
+      {
+        "src": "/projects/lenskart/slice-19.webp",
+        "width": 1400,
+        "height": 816
+      },
+      {
+        "src": "/projects/lenskart/slice-20.webp",
+        "width": 1400,
+        "height": 761
+      },
+      {
+        "src": "/projects/lenskart/slice-21.webp",
+        "width": 1400,
+        "height": 933
+      },
+      {
+        "src": "/projects/lenskart/slice-22.webp",
+        "width": 1400,
+        "height": 505
+      },
+      {
+        "src": "/projects/lenskart/slice-23.webp",
+        "width": 1400,
+        "height": 826
+      },
+      {
+        "src": "/projects/lenskart/slice-24.webp",
+        "width": 1400,
+        "height": 1291
+      },
+      {
+        "src": "/projects/lenskart/slice-25.webp",
+        "width": 1400,
+        "height": 885
+      },
+      {
+        "src": "/projects/lenskart/slice-26.webp",
+        "width": 1400,
+        "height": 1062
+      },
+      {
+        "src": "/projects/lenskart/slice-27.webp",
+        "width": 1400,
+        "height": 922
+      },
+      {
+        "src": "/projects/lenskart/slice-28.webp",
+        "width": 1400,
+        "height": 887
+      },
+      {
+        "src": "/projects/lenskart/slice-29.webp",
+        "width": 1400,
+        "height": 911
+      },
+      {
+        "src": "/projects/lenskart/slice-30.webp",
+        "width": 1400,
+        "height": 867
+      },
+      {
+        "src": "/projects/lenskart/slice-31.webp",
+        "width": 1400,
+        "height": 856
+      },
+      {
+        "src": "/projects/lenskart/slice-32.webp",
+        "width": 1400,
+        "height": 940
+      },
+      {
+        "src": "/projects/lenskart/slice-33.webp",
+        "width": 1400,
+        "height": 923
+      },
+      {
+        "src": "/projects/lenskart/slice-34.webp",
+        "width": 1400,
+        "height": 1020
+      },
+      {
+        "src": "/projects/lenskart/slice-35.webp",
+        "width": 1400,
+        "height": 865
+      },
+      {
+        "src": "/projects/lenskart/slice-36.webp",
+        "width": 1400,
+        "height": 1000
+      },
+      {
+        "src": "/projects/lenskart/slice-37.webp",
+        "width": 1400,
+        "height": 937
+      },
+      {
+        "src": "/projects/lenskart/slice-38.webp",
+        "width": 1400,
+        "height": 1036
+      },
+      {
+        "src": "/projects/lenskart/slice-39.webp",
+        "width": 1400,
+        "height": 1043
+      },
+      {
+        "src": "/projects/lenskart/slice-40.webp",
+        "width": 1400,
+        "height": 1020
+      },
+      {
+        "src": "/projects/lenskart/slice-41.webp",
+        "width": 1400,
+        "height": 971
+      },
+      {
+        "src": "/projects/lenskart/slice-42.webp",
+        "width": 1400,
+        "height": 1217
+      },
+      {
+        "src": "/projects/lenskart/slice-43.webp",
+        "width": 1400,
+        "height": 981
+      },
+      {
+        "src": "/projects/lenskart/slice-44.webp",
+        "width": 1400,
+        "height": 1419
+      },
+      {
+        "src": "/projects/lenskart/slice-55.webp",
+        "width": 1400,
+        "height": 478
+      }
+    ]
+  },
+  "old-man-and-the-sea": {
+    "cover": {
+      "src": "/projects/old-man-and-the-sea/cover.webp",
+      "width": 1920,
+      "height": 1040
+    },
+    "images": [
+      {
+        "src": "/projects/old-man-and-the-sea/01.webp",
+        "width": 1400,
+        "height": 800
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/02.webp",
+        "width": 1400,
+        "height": 200
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/03.gif",
+        "width": 1400,
+        "height": 1000,
+        "card": "/projects/old-man-and-the-sea/03.card.webp"
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/04.webp",
+        "width": 1400,
+        "height": 700
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/05.webp",
+        "width": 1400,
+        "height": 900
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/06.webp",
+        "width": 1400,
+        "height": 800
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/07.gif",
+        "width": 1400,
+        "height": 450,
+        "card": "/projects/old-man-and-the-sea/07.card.webp"
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/08.webp",
+        "width": 1400,
+        "height": 323
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/09.webp",
+        "width": 1400,
+        "height": 1777
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/10.webp",
+        "width": 1400,
+        "height": 1777
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/11.webp",
+        "width": 1400,
+        "height": 550
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/12.gif",
+        "width": 1400,
+        "height": 1000,
+        "card": "/projects/old-man-and-the-sea/12.card.webp"
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/13.gif",
+        "width": 1400,
+        "height": 1000,
+        "card": "/projects/old-man-and-the-sea/13.card.webp"
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/14.gif",
+        "width": 1400,
+        "height": 1000,
+        "card": "/projects/old-man-and-the-sea/14.card.webp"
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/15.webp",
+        "width": 1400,
+        "height": 1100
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/16.webp",
+        "width": 1400,
+        "height": 1100
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/17.webp",
+        "width": 1400,
+        "height": 260
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/18.webp",
+        "width": 1400,
+        "height": 850
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/19.webp",
+        "width": 1400,
+        "height": 800
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/20.webp",
+        "width": 1400,
+        "height": 850
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/21.webp",
+        "width": 1400,
+        "height": 826
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/22.gif",
+        "width": 1400,
+        "height": 700,
+        "card": "/projects/old-man-and-the-sea/22.card.webp"
+      },
+      {
+        "src": "/projects/old-man-and-the-sea/23.webp",
+        "width": 1400,
+        "height": 800
+      }
+    ]
+  },
+  "photography-2022": {
+    "cover": null,
+    "images": [
+      {
+        "src": "/projects/photography-2022/01.webp",
+        "width": 2800,
+        "height": 1867,
+        "card": "/projects/photography-2022/01.card.webp"
+      },
+      {
+        "src": "/projects/photography-2022/02.webp",
+        "width": 2020,
+        "height": 1515,
+        "card": "/projects/photography-2022/02.card.webp"
+      },
+      {
+        "src": "/projects/photography-2022/03.webp",
+        "width": 2020,
+        "height": 1515,
+        "card": "/projects/photography-2022/03.card.webp"
+      },
+      {
+        "src": "/projects/photography-2022/04.webp",
+        "width": 2800,
+        "height": 2100,
+        "card": "/projects/photography-2022/04.card.webp"
+      },
+      {
+        "src": "/projects/photography-2022/05.webp",
+        "width": 2800,
+        "height": 2100,
+        "card": "/projects/photography-2022/05.card.webp"
+      },
+      {
+        "src": "/projects/photography-2022/06.webp",
+        "width": 2800,
+        "height": 2100,
+        "card": "/projects/photography-2022/06.card.webp"
+      },
+      {
+        "src": "/projects/photography-2022/07.webp",
+        "width": 2800,
+        "height": 2100,
+        "card": "/projects/photography-2022/07.card.webp"
+      }
+    ]
+  },
+  "photography-2026": {
+    "cover": null,
+    "images": [
+      {
+        "src": "/projects/photography-2026/01.webp",
+        "width": 2800,
+        "height": 1867,
+        "card": "/projects/photography-2026/01.card.webp"
+      },
+      {
+        "src": "/projects/photography-2026/02.webp",
+        "width": 2800,
+        "height": 1867,
+        "card": "/projects/photography-2026/02.card.webp"
+      },
+      {
+        "src": "/projects/photography-2026/03.webp",
+        "width": 2800,
+        "height": 1867,
+        "card": "/projects/photography-2026/03.card.webp"
+      },
+      {
+        "src": "/projects/photography-2026/04.webp",
+        "width": 2800,
+        "height": 1867,
+        "card": "/projects/photography-2026/04.card.webp"
+      },
+      {
+        "src": "/projects/photography-2026/05.webp",
+        "width": 2800,
+        "height": 2100,
+        "card": "/projects/photography-2026/05.card.webp"
+      },
+      {
+        "src": "/projects/photography-2026/06.webp",
+        "width": 2800,
+        "height": 1867,
+        "card": "/projects/photography-2026/06.card.webp"
+      },
+      {
+        "src": "/projects/photography-2026/07.webp",
+        "width": 2800,
+        "height": 1867,
+        "card": "/projects/photography-2026/07.card.webp"
+      },
+      {
+        "src": "/projects/photography-2026/08.webp",
+        "width": 2800,
+        "height": 1867,
+        "card": "/projects/photography-2026/08.card.webp"
+      },
+      {
+        "src": "/projects/photography-2026/09.webp",
+        "width": 2800,
+        "height": 1867,
+        "card": "/projects/photography-2026/09.card.webp"
+      },
+      {
+        "src": "/projects/photography-2026/10.webp",
+        "width": 2800,
+        "height": 1870,
+        "card": "/projects/photography-2026/10.card.webp"
+      },
+      {
+        "src": "/projects/photography-2026/11.webp",
+        "width": 2800,
+        "height": 1870,
+        "card": "/projects/photography-2026/11.card.webp"
+      },
+      {
+        "src": "/projects/photography-2026/12.webp",
+        "width": 2800,
+        "height": 2100,
+        "card": "/projects/photography-2026/12.card.webp"
+      },
+      {
+        "src": "/projects/photography-2026/13.webp",
+        "width": 2800,
+        "height": 1870,
+        "card": "/projects/photography-2026/13.card.webp"
+      },
+      {
+        "src": "/projects/photography-2026/14.webp",
+        "width": 2800,
+        "height": 1867,
+        "card": "/projects/photography-2026/14.card.webp"
+      },
+      {
+        "src": "/projects/photography-2026/15.webp",
+        "width": 2800,
+        "height": 1867,
+        "card": "/projects/photography-2026/15.card.webp"
+      },
+      {
+        "src": "/projects/photography-2026/16.webp",
+        "width": 2800,
+        "height": 1867,
+        "card": "/projects/photography-2026/16.card.webp"
+      },
+      {
+        "src": "/projects/photography-2026/17.webp",
+        "width": 2800,
+        "height": 1866,
+        "card": "/projects/photography-2026/17.card.webp"
+      }
+    ]
+  },
+  "sketchbook": {
+    "cover": null,
+    "images": [
+      {
+        "src": "/projects/sketchbook/01.webp",
+        "width": 2400,
+        "height": 2400,
+        "card": "/projects/sketchbook/01.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/02.webp",
+        "width": 1440,
+        "height": 1800,
+        "card": "/projects/sketchbook/02.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/03.webp",
+        "width": 1440,
+        "height": 1772,
+        "card": "/projects/sketchbook/03.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/04.webp",
+        "width": 1440,
+        "height": 1001,
+        "card": "/projects/sketchbook/04.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/05.webp",
+        "width": 1440,
+        "height": 1440,
+        "card": "/projects/sketchbook/05.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/06.webp",
+        "width": 873,
+        "height": 873,
+        "card": "/projects/sketchbook/06.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/07.webp",
+        "width": 1440,
+        "height": 1801,
+        "card": "/projects/sketchbook/07.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/08.webp",
+        "width": 2800,
+        "height": 2800,
+        "card": "/projects/sketchbook/08.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/09.webp",
+        "width": 1900,
+        "height": 891,
+        "card": "/projects/sketchbook/09.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/10.webp",
+        "width": 1080,
+        "height": 784,
+        "card": "/projects/sketchbook/10.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/11.webp",
+        "width": 1529,
+        "height": 779,
+        "card": "/projects/sketchbook/11.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/12.webp",
+        "width": 1059,
+        "height": 779,
+        "card": "/projects/sketchbook/12.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/13.webp",
+        "width": 1080,
+        "height": 1502,
+        "card": "/projects/sketchbook/13.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/14.webp",
+        "width": 2800,
+        "height": 1867,
+        "card": "/projects/sketchbook/14.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/15.webp",
+        "width": 2800,
+        "height": 1575,
+        "card": "/projects/sketchbook/15.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/16.webp",
+        "width": 2188,
+        "height": 1378,
+        "card": "/projects/sketchbook/16.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/17.webp",
+        "width": 2800,
+        "height": 1575,
+        "card": "/projects/sketchbook/17.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/18.webp",
+        "width": 756,
+        "height": 1098,
+        "card": "/projects/sketchbook/18.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/19.webp",
+        "width": 758,
+        "height": 1098,
+        "card": "/projects/sketchbook/19.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/20.webp",
+        "width": 1080,
+        "height": 779,
+        "card": "/projects/sketchbook/20.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/21.webp",
+        "width": 1080,
+        "height": 779,
+        "card": "/projects/sketchbook/21.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/22.webp",
+        "width": 1080,
+        "height": 729,
+        "card": "/projects/sketchbook/22.card.webp"
+      },
+      {
+        "src": "/projects/sketchbook/23.webp",
+        "width": 1080,
+        "height": 729,
+        "card": "/projects/sketchbook/23.card.webp"
+      }
+    ]
+  },
+  "tiles-mosaic-tool": {
+    "cover": null,
+    "images": [
+      {
+        "src": "/projects/tiles-mosaic-tool/01.webp",
+        "width": 1280,
+        "height": 1280,
+        "card": "/projects/tiles-mosaic-tool/01.card.webp"
+      },
+      {
+        "src": "/projects/tiles-mosaic-tool/02.webp",
+        "width": 1200,
+        "height": 1200,
+        "card": "/projects/tiles-mosaic-tool/02.card.webp"
+      },
+      {
+        "src": "/projects/tiles-mosaic-tool/03.webp",
+        "width": 1280,
+        "height": 1280,
+        "card": "/projects/tiles-mosaic-tool/03.card.webp"
+      },
+      {
+        "src": "/projects/tiles-mosaic-tool/04.gif",
+        "width": 1156,
+        "height": 702,
+        "card": "/projects/tiles-mosaic-tool/04.card.webp"
+      },
+      {
+        "src": "/projects/tiles-mosaic-tool/05.webp",
+        "width": 1024,
+        "height": 1024,
+        "card": "/projects/tiles-mosaic-tool/05.card.webp"
+      },
+      {
+        "src": "/projects/tiles-mosaic-tool/06.webp",
+        "width": 1208,
+        "height": 1208,
+        "card": "/projects/tiles-mosaic-tool/06.card.webp"
+      },
+      {
+        "src": "/projects/tiles-mosaic-tool/07.webp",
+        "width": 1024,
+        "height": 1024,
+        "card": "/projects/tiles-mosaic-tool/07.card.webp"
+      },
+      {
+        "src": "/projects/tiles-mosaic-tool/08.webp",
+        "width": 1200,
+        "height": 1200,
+        "card": "/projects/tiles-mosaic-tool/08.card.webp"
+      },
+      {
+        "src": "/projects/tiles-mosaic-tool/09.webp",
+        "width": 1024,
+        "height": 1024,
+        "card": "/projects/tiles-mosaic-tool/09.card.webp"
+      },
+      {
+        "src": "/projects/tiles-mosaic-tool/10.webp",
+        "width": 1200,
+        "height": 1200,
+        "card": "/projects/tiles-mosaic-tool/10.card.webp"
+      }
+    ]
+  }
+}

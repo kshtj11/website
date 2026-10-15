@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+.DS_Store
+# generated at build time
+# image originals (only the optimized output in public/projects is committed)
+media-src/
