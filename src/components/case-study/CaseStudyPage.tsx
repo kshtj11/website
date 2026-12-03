@@ -8,6 +8,7 @@ import MediaFrame from "../shared/MediaFrame";
 import { Reveal } from "../shared/Reveal";
 import Blocks from "./Blocks";
 import CaseStudyHero from "./CaseStudyHero";
+import BackPill from "./BackPill";
 
 const SECTION = "flex w-full scroll-mt-24 flex-col";
 
@@ -63,6 +64,11 @@ export default function CaseStudyPage({ project }: { project: Project }) {
   const { intro, list } = chapters(project.blocks);
   const gallery = project.images?.length && project.caseStudyImages !== "blocks" ? project.images : null;
   const hasMore = projectsIn(tab).some((p) => p.slug !== project.slug);
+  // What the back pill fans out on hover: covers of the grid it returns to (others first, then this one), each a link. Max 3.
+  const peekItems = [...projectsIn(tab).filter((p) => p.slug !== project.slug), project]
+    .filter((p) => p.cover)
+    .slice(0, 3)
+    .map((p) => ({ src: p.cover!, href: projectHref(p), title: p.title }));
 
   const items = [
     { id: "overview", label: "Overview" },
@@ -80,16 +86,7 @@ export default function CaseStudyPage({ project }: { project: Project }) {
         label="Case study sections"
         className="max-w-[1200px] pt-4"
         header={
-          // Back pill: same recipe as ProjectChip — brand tint at rest, solid brand on hover; arrow nudges left.
-          <Link
-            href={backHref}
-            className="group inline-flex w-fit items-center gap-1.5 rounded-full bg-[var(--brand-accent-soft)] py-1.5 pl-2.5 pr-3.5 text-sm font-semibold text-[var(--brand-accent)] transition-colors duration-200 hover:bg-[var(--brand-accent)] hover:text-white"
-          >
-            <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" className="transition-transform duration-200 group-hover:-translate-x-0.5">
-              <path d="M8.5 3 4.5 7l4 4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-            {tab === "work" ? "All work" : "All play"}
-          </Link>
+          <BackPill href={backHref} label="Back" items={peekItems} />
         }
       >
         <section id="overview" data-rail-section className={SECTION}>

@@ -236,3 +236,46 @@ body {
     background: #e4e4e7;
   }
 }
+
+/* ---------- peek: a link previews its destination (BackPill) ----------
+ * Covers sit tucked and shrunk behind the pill; hover/focus springs them up into a fan (overshoot, 45ms stagger).
+ * They are links: after the pointer leaves they float for ~0.3s before folding back (reverse order), so you
+ * can glide from the pill onto a cover. visibility (delayed) keeps hidden covers from catching clicks. */
+.peek-card {
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(-6px, 10px) rotate(0deg) scale(0.4);
+  transition:
+    transform 260ms var(--ease-out) calc(300ms + (2 - var(--i)) * 30ms),
+    opacity 160ms var(--ease-out) calc(300ms + (2 - var(--i)) * 30ms),
+    visibility 0s linear calc(460ms + (2 - var(--i)) * 30ms);
+}
+.peek:hover .peek-card,
+.peek:focus-within .peek-card {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(var(--x), var(--y)) rotate(var(--r)) scale(1);
+  transition:
+    transform 520ms cubic-bezier(0.34, 1.56, 0.64, 1) calc(var(--i) * 45ms),
+    opacity 140ms var(--ease-out) calc(var(--i) * 45ms),
+    visibility 0s linear 0s;
+}
+/* The cover under the pointer straightens, lifts and comes to the front. */
+.peek .peek-card.peek-card:hover,
+.peek .peek-card.peek-card:focus-visible {
+  z-index: 1;
+  transform: translate(var(--x), calc(var(--y) - 4px)) rotate(0deg) scale(1.15);
+  transition: transform 220ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .peek-card,
+  .peek:hover .peek-card,
+  .peek:focus-within .peek-card,
+  .peek .peek-card:hover {
+    transition: opacity 150ms linear, visibility 0s linear 300ms;
+  }
+  .peek:hover .peek-card,
+  .peek:focus-within .peek-card {
+    transition: opacity 150ms linear, visibility 0s;
+  }
+}
