@@ -55,13 +55,13 @@ export function ProjectLinks({ links }: { links?: Project["links"] }) {
 }
 
 /**
- * Case-study hero inside the 800px reading column:
+ * Case-study hero, left-aligned in the side-rail content column:
  *   logo 80×80 → title t-title → facts row (gap-5) → links → hairline → cover.
  * Each step fades in 80ms after the last.
  */
 export default function CaseStudyHero({ project }: { project: Project }) {
   return (
-    <div className="flex w-full flex-col items-start justify-center gap-8 px-8 pb-16 pt-1">
+    <div className="flex w-full flex-col items-start justify-center gap-8 pb-16 pt-1">
       {project.logo && (
         <Reveal kind="text">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -75,7 +75,7 @@ export default function CaseStudyHero({ project }: { project: Project }) {
             <h1 className="t-title text-[var(--ink-strong)]">{project.title}</h1>
             <ProjectChip chip={project.chip} />
           </div>
-          <p className="t-hero mt-2 text-[var(--ink-subtle)]">{project.description}</p>
+          <p className="t-hero mt-2 max-w-[720px] text-[var(--ink-subtle)]">{project.description}</p>
         </Reveal>
 
         {project.metadata && (

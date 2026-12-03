@@ -5,22 +5,22 @@ import { Reveal } from "../shared/Reveal";
 
 /*
  * Case-study reading rhythm:
- *   column     max-w-[800px], centered, px-8 inside
+ *   column     side-rail content column (≤1200px), left-aligned, no inner padding
  *   blocks     py-10 for media, py-16 for chapter titles
  *   headings   t-block (Heading/Block, 24px SemiBold), zinc-900
- *   body       text-base, zinc-600, paragraphs 24px apart, max ~480px measure
+ *   body       text-base, zinc-600, paragraphs 24px apart, max 640px measure
  */
 
 const IMAGE_WIDTH = {
-  small: "max-w-[400px]",
-  medium: "max-w-[600px]",
-  large: "max-w-[800px]",
+  small: "max-w-[480px]",
+  medium: "max-w-[720px]",
+  large: "max-w-none",
   full: "max-w-none",
   wide: "max-w-none",
 } as const;
 
-/** Breaks out of the 800px reading column to 1100px (never wider than the window minus 24px gutters). */
-const WIDE = "relative left-1/2 w-[min(1100px,calc(100vw-48px))] -translate-x-1/2";
+/** Wide blocks fill the content column (the side-rail layout is already wide). */
+const WIDE = "w-full";
 
 function Caption({ text }: { text?: string }) {
   if (!text) return null;
@@ -58,7 +58,7 @@ function BlockView({ block }: { block: Block }) {
   switch (block.type) {
     case "sectionTitle":
       return (
-        <Reveal kind="text" className="flex w-full flex-col gap-3 px-8 py-16">
+        <Reveal kind="text" className="flex w-full flex-col gap-3 py-16">
           {block.number && <p className="t-label text-[var(--ink-subtle)]">{block.number}</p>}
           <h2 className="t-title text-[var(--ink-strong)] max-md:text-3xl">{block.title}</h2>
           {block.subtitle && <p className="max-w-[480px] text-lg leading-normal text-[var(--ink-muted)]">{block.subtitle}</p>}
@@ -70,12 +70,12 @@ function BlockView({ block }: { block: Block }) {
         <Reveal
           kind="text"
           className={clsx(
-            "w-full px-8 py-10",
+            "w-full py-10",
             block.heading && "grid grid-cols-[1fr_2fr] gap-10 max-md:flex max-md:flex-col max-md:gap-4",
           )}
         >
           {block.heading && <h3 className="t-block text-[var(--ink-strong)]">{block.heading}</h3>}
-          <div className="max-w-[480px]">
+          <div className="max-w-[640px]">
             <Paragraphs body={block.body} />
           </div>
         </Reveal>
@@ -83,7 +83,7 @@ function BlockView({ block }: { block: Block }) {
 
     case "image":
       return (
-        <Reveal className={clsx("flex flex-col items-center py-10", block.size === "wide" ? WIDE : "w-full px-8")}>
+        <Reveal className={clsx("flex flex-col items-center py-10", block.size === "wide" ? WIDE : "w-full")}>
           <Figure media={block} aspect={block.aspect} className={IMAGE_WIDTH[block.size ?? "large"]} />
         </Reveal>
       );
@@ -91,7 +91,7 @@ function BlockView({ block }: { block: Block }) {
     case "gallery": {
       const cols = { 2: "md:grid-cols-2", 3: "md:grid-cols-3", 4: "md:grid-cols-4" }[block.columns ?? 3];
       return (
-        <div className={clsx("grid grid-cols-2 gap-4 py-10", cols, block.wide ? WIDE : "w-full px-8")}>
+        <div className={clsx("grid grid-cols-2 gap-4 py-10", cols, block.wide ? WIDE : "w-full")}>
           {block.images.map((m, i) => (
             <Reveal key={i} delay={i * 80}>
               <Figure media={m} aspect={block.aspect ?? "1/1"} />
@@ -105,7 +105,7 @@ function BlockView({ block }: { block: Block }) {
       return (
         <Reveal
           className={clsx(
-            "flex w-full items-center gap-14 px-8 py-10 max-md:flex-col max-md:items-start max-md:gap-8",
+            "flex w-full items-center gap-14 py-10 max-md:flex-col max-md:items-start max-md:gap-8",
             block.imageSide === "left" && "md:flex-row-reverse",
           )}
         >
@@ -119,7 +119,7 @@ function BlockView({ block }: { block: Block }) {
 
     case "quote":
       return (
-        <Reveal kind="text" className="w-full px-8 py-10">
+        <Reveal kind="text" className="w-full py-10">
           <blockquote className="flex flex-col gap-4 rounded-3xl bg-zinc-50 px-10 py-10 max-md:px-6">
             <p className="t-block text-[var(--ink-strong)]">&ldquo;{block.quote}&rdquo;</p>
             {(block.author || block.role) && (
@@ -134,7 +134,7 @@ function BlockView({ block }: { block: Block }) {
 
     case "video":
       return (
-        <Reveal className="w-full px-8 py-10">
+        <Reveal className="w-full py-10">
           <div className="relative aspect-video w-full overflow-hidden rounded-3xl bg-[var(--placeholder)]">
             {block.youtubeId ? (
               <iframe
@@ -156,7 +156,7 @@ function BlockView({ block }: { block: Block }) {
 
     case "embed":
       return (
-        <Reveal className="w-full px-8 py-10">
+        <Reveal className="w-full py-10">
           <iframe
             src={block.url}
             title={block.caption ?? "Embedded project"}
@@ -170,7 +170,7 @@ function BlockView({ block }: { block: Block }) {
 
     case "learnings":
       return (
-        <div className="flex w-full flex-col gap-6 px-8 py-10">
+        <div className="flex w-full flex-col gap-6 py-10">
           {block.title && (
             <Reveal kind="text">
               <h3 className="t-block text-[var(--ink-strong)]">{block.title}</h3>
@@ -189,7 +189,7 @@ function BlockView({ block }: { block: Block }) {
 
     case "divider":
       return (
-        <div className="w-full px-8 py-8">
+        <div className="w-full py-8">
           <div className="rule" />
         </div>
       );

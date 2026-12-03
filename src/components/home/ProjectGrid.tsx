@@ -1,44 +1,18 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback } from "react";
 import { useRouter } from "next/navigation";
 import type { Project } from "@/content/types";
 import { projectHref } from "@/content/projects";
 import ProjectCard from "./ProjectCard";
-import PreviewModal from "./PreviewModal";
 
 /**
  * Card grid: 1 column on tablet/small laptops, 2 columns from 1280px (gap-6, px-16); mobile stacks (gap-8, px-6).
- * Desktop click → preview popup with the URL updated in place; mobile click → full page.
+ * Every click opens the full case-study page (side rail + sections). PreviewModal is kept but unused.
  */
 export default function ProjectGrid({ projects }: { projects: Project[] }) {
   const router = useRouter();
-  const [open, setOpen] = useState<Project | null>(null);
-
-  const handleOpen = useCallback(
-    (project: Project) => {
-      const href = projectHref(project);
-      if (window.innerWidth < 768) {
-        router.push(href);
-        return;
-      }
-      setOpen(project);
-      window.history.pushState(null, "", href);
-    },
-    [router],
-  );
-
-  // Browser back while the popup is open just closes it.
-  useEffect(() => {
-    const onPop = () => setOpen(null);
-    window.addEventListener("popstate", onPop);
-    return () => window.removeEventListener("popstate", onPop);
-  }, []);
-
-  const handleClose = useCallback(() => {
-    setOpen(null);
-    window.history.back();
-  }, []);
+  const handleOpen = useCallback((project: Project) => router.push(projectHref(project)), [router]);
 
   return (
     <>
@@ -52,8 +26,6 @@ export default function ProjectGrid({ projects }: { projects: Project[] }) {
           <ProjectCard key={p.slug} project={p} onOpen={handleOpen} index={i} />
         ))}
       </div>
-
-      {open && <PreviewModal key={open.slug} project={open} onClose={handleClose} />}
     </>
   );
 }

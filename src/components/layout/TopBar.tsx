@@ -6,11 +6,10 @@ import { navTabs, site, type NavTabId } from "@/content/site";
  * Top bar: name + role on the left, Work / Play / About / Resume right-aligned to the page gutter.
  *   active tab   bold, brand pink
  *   Resume       same grey as the other links, opens the Drive PDF in a new tab
- *   sticky       only on Play and About (Work scrolls away with the hero)
+ *   sticky       on Play, About and case studies (the Work home scrolls away with the hero)
  * Desktop: links 32px apart. Mobile: name row, links row.
  */
-export default function TopBar({ activeTab }: { activeTab: NavTabId }) {
-  const sticky = activeTab !== "work";
+export default function TopBar({ activeTab, sticky = activeTab !== "work" }: { activeTab: NavTabId; sticky?: boolean }) {
   return (
     <div
       className={clsx(

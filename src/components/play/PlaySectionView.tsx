@@ -156,7 +156,7 @@ export default function PlaySectionView({
   const { ready, needsTap, load } = useDeferredLoad(ref, !!section.deferred);
   const two = section.columns === 2;
   return (
-    <section ref={ref} id={section.id} data-play-section className="flex w-full scroll-mt-24 flex-col items-start gap-3">
+    <section ref={ref} id={section.id} data-rail-section className="flex w-full scroll-mt-24 flex-col items-start gap-3">
       <Reveal kind="text" className="w-full">
         <SectionHeader section={section} />
       </Reveal>
