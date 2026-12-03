@@ -44,7 +44,7 @@ const BRAND = [
 
 type RGB = number[];
 
-function brandAt(t: number): RGB {
+export function brandAt(t: number): RGB {
   if (t <= BRAND[0][0]) return [...BRAND[0][1]];
   for (let i = 1; i < BRAND.length; i++) {
     const [p1, c1] = BRAND[i];
@@ -56,7 +56,7 @@ function brandAt(t: number): RGB {
 }
 
 /** A vivid random colour (any hue). */
-function noiseColour(): RGB {
+export function noiseColour(): RGB {
   const h = Math.random() * 360;
   const s = 0.7 + Math.random() * 0.25;
   const l = 0.5 + Math.random() * 0.15;
@@ -68,10 +68,10 @@ function noiseColour(): RGB {
 }
 
 /** Quadtree of the element's letterforms, from its text rendered into an offscreen mask. */
-function buildLevels(el: HTMLElement, text: string) {
-  const ROOT = MOTION.root;
+export function buildLevels(el: HTMLElement, text: string, root: number = MOTION.root, width?: number) {
+  const ROOT = root;
   const cs = getComputedStyle(el);
-  const w = el.offsetWidth;
+  const w = width ?? el.offsetWidth;
   const h = el.offsetHeight;
   const cols = Math.ceil(w / ROOT);
   const rows = Math.ceil(h / ROOT);

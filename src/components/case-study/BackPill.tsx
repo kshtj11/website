@@ -1,19 +1,10 @@
 import Link from "next/link";
-
-/** Final resting pose of each peek card, relative to its tucked spot behind the pill's right end. */
-const FAN = [
-  { x: "10px", y: "-12px", r: "-10deg" },
-  { x: "44px", y: "-18px", r: "3deg" },
-  { x: "78px", y: "-10px", r: "14deg" },
-];
-
-export type PeekItem = { src: string; href: string; title: string };
+import PeekCards, { type PeekItem } from "../shared/Peek";
 
 /**
- * "‹ Back" pill that previews where it goes: on hover/focus, up to 3 project covers (square, like the Work
- * cards) spring up out from behind it and fan to the right (45ms stagger, slight overshoot). The covers are
- * links: they float for ~0.3s after the pointer leaves, so you can glide onto one and jump straight there.
- * Pure CSS (.peek in globals.css), no layout shift. Colours = ProjectChip: tint at rest, solid on hover.
+ * "‹ Back" pill at the top of the case-study rail. Hover/focus fans the covers of the grid it returns to
+ * (shared/Peek, dir "right"); each cover is a shortcut straight to that project.
+ * Colours = ProjectChip: brand tint at rest, solid brand on hover.
  */
 export default function BackPill({ href, label, items }: { href: string; label: string; items: PeekItem[] }) {
   return (
@@ -27,21 +18,7 @@ export default function BackPill({ href, label, items }: { href: string; label: 
         </svg>
         {label}
       </Link>
-      <div className="absolute right-2 top-1/2 z-0">
-        {items.slice(0, 3).map((it, i) => (
-          <Link
-            key={it.href}
-            href={it.href}
-            aria-label={it.title}
-            title={it.title}
-            className="peek-card absolute -top-[22px] left-0 block size-11 overflow-hidden rounded-[10px] shadow-[var(--shadow-lift)] ring-2 ring-white"
-            style={{ "--i": i, "--x": FAN[i].x, "--y": FAN[i].y, "--r": FAN[i].r } as React.CSSProperties}
-          >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={it.src} alt="" className="size-full max-w-none object-cover" />
-          </Link>
-        ))}
-      </div>
+      <PeekCards items={items} dir="right" />
     </div>
   );
 }

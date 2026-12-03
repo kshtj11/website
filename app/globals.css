@@ -244,7 +244,7 @@ body {
 .peek-card {
   opacity: 0;
   visibility: hidden;
-  transform: translate(-6px, 10px) rotate(0deg) scale(0.4);
+  transform: translate(var(--x0, -6px), var(--y0, 10px)) rotate(0deg) scale(0.4);
   transition:
     transform 260ms var(--ease-out) calc(300ms + (2 - var(--i)) * 30ms),
     opacity 160ms var(--ease-out) calc(300ms + (2 - var(--i)) * 30ms),
@@ -279,3 +279,4 @@ body {
     transition: opacity 150ms linear, visibility 0s;
   }
 }
+

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { navTabs, site } from "@/content/site";
 import { Reveal } from "../shared/Reveal";
-import { ArrowUpRight } from "../shared/icons";
+import CopyEmail from "../shared/CopyEmail";
 
 const LINK = "t-label text-[var(--ink-subtle)] transition-colors hover:text-[var(--brand-accent)]";
 
@@ -30,10 +30,8 @@ export default function Footer() {
           </nav>
 
           <div className="flex flex-col items-start gap-2">
-            <a href={`mailto:${site.email}`} className="group inline-flex items-center gap-1 t-label text-[var(--ink)] transition-colors hover:text-[var(--brand-accent)]">
-              {site.email}
-              <ArrowUpRight className="opacity-0 transition-opacity group-hover:opacity-100" />
-            </a>
+            {/* Click copies; the address crumbles into blocks and rebuilds as "copied!" */}
+            <CopyEmail email={site.email} className="t-label cursor-pointer text-left text-[var(--ink)] transition-colors hover:text-[var(--brand-accent)]" />
             {site.socials.map((s) => (
               <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" className={LINK}>
                 {s.label}

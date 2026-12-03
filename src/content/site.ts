@@ -15,7 +15,7 @@ export const site = {
   title: "Kshitij Ghag", // browser tab + link previews
   description: "Interaction designer. Portfolio of work, play, and experiments.", // PLACEHOLDER
 
-  email: "hello@kshtj.in", // PLACEHOLDER — use an address that actually receives mail
+  email: "kmghag1@gmail.com",
 
   socials: [
     { label: "Behance", href: "https://www.behance.net/" }, // PLACEHOLDER
